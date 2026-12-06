@@ -36,3 +36,5 @@ yarn-error.log*
 
 # sanity studio
 /nikkosanity/node_modules
+
+.env*
